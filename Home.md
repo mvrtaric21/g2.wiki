@@ -14,15 +14,15 @@ Aplikacija bi bila povezana sa sustavima Moodle i Studomat. Povezanost sa sustav
 
 ## Funkcionalni zahtjevi
 Identifikator | 1
--|-
+-|
 Zahtjev | Sustav će omogućiti prijavu u sustav samo nastavnicima koji su na tom kolegiju.
--|-
+-|
 Obrazloženje | Ovaj zahtjev je potreban kako bi podaci studenata mogli ostati zaštićeni.
--|-
+-|
 Način provjere | Pokušaj prijave vanjske osobe.
--|-
+-|
 Prioritet | 1
--|-
+-|
 Izvor | Korisnički zahtjevi - Model praćenja APP
 
 
