@@ -29,6 +29,7 @@ Način provjere | Uvoz popisa studenata u sustav iz Studomata
 Prioritet | 2
 Izvor | Korisnički zahtjevi - Model praćenja APP
 
+
 Identifikator | 3
 -| -
 Zahtjev | Sustav će omogućiti nastavniku da unese prisutnost studenata na predavanju
@@ -36,6 +37,7 @@ Obrazloženje | Ovaj zahtjev je potreban kako bi se nastavnici imali mogućnost 
 Način provjere | Unos dolaska jednog studenta
 Prioritet | 1
 Izvor | Korisnički zahtjevi - Model praćenja APP
+
 
 Identifikator | 4
 -| -
@@ -45,6 +47,7 @@ Način provjere | Promjena u tablici s bodovima
 Prioritet | 1
 Izvor | Korisnički zahtjevi - Model praćenja APP
 
+
 Identifikator | 5
 -| -
 Zahtjev | Sustav će omogućiti nastavnicima da vide stanje prisutnosti i stanje bodova studenata.
@@ -52,6 +55,7 @@ Obrazloženje | Ovaj zahtjev je potreban kako bi se nastavnici vidjeli trenutno 
 Način provjere | Pregled studenata u sustavu
 Prioritet | 3
 Izvor | Korisnički zahtjevi - Model praćenja APP
+
 
 Identifikator | 6
 -| -
@@ -61,6 +65,7 @@ Način provjere | Unos bodova jednom studentu
 Prioritet | 2
 Izvor | Korisnički zahtjevi - Model praćenja APP
 
+
 Identifikator | 7
 -| -
 Zahtjev | Sustav će omogućiti nastavniku da sortira studente preko nekog zahtjeva
@@ -69,6 +74,7 @@ Način provjere | Sortiranje prema potpisu
 Prioritet | 2
 Izvor | Korisnički zahtjevi - Model praćenja APP
 
+
 Identifikator | 8
 -| -
 Zahtjev | Sustav će nastavniku dati prijedlog ocjene svakom studentu uz uvjet da neće predložiti ocjenu studentima koji nemaju pravo potpisa
@@ -76,6 +82,7 @@ Obrazloženje | Ovaj zahtjev je potreban kako bi se nastavnicima ubrzao unos ocj
 Način provjere | Unos bodova nekom studentu i vidjet će se je li sustav predložio ocjenu
 Prioritet | 4
 Izvor | Korisnički zahtjevi - Model praćenja APP
+
 
 Identifikator | 9
 -| -
