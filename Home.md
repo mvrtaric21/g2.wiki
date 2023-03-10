@@ -33,7 +33,7 @@ Izvor | Korisnički zahtjevi - Model praćenja APP
 Identifikator | 3
 -| -
 Zahtjev | Sustav će omogućiti nastavniku da unese prisutnost studenata na predavanju
-Obrazloženje | Ovaj zahtjev je potreban kako bi se nastavnici imali mogućnost uvida u stanje dolazaka studenata i tako znati ko ima/nema pravo potpisa
+Obrazloženje | Ovaj zahtjev je potreban kako bi nastavnici imali mogućnost uvida u stanje dolazaka studenata i tako znati tko ima ili nema pravo potpisa
 Način provjere | Unos dolaska jednog studenta
 Prioritet | 1
 Izvor | Korisnički zahtjevi - Model praćenja APP
